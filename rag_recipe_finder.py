@@ -371,7 +371,7 @@ Instructions: {instructions}"""
             Generated response
         """
         if not search_results:
-            return "I couldn't find any recipes matching your query. Please try different keywords."
+            return "I couldn't find any recipes matching your query. Please try entering different keywords."
         
         # Prepare context from search results
         context_parts = []
