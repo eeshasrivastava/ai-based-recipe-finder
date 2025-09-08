@@ -1,0 +1,22 @@
+# Core data processing
+pandas>=1.5.0
+numpy>=1.21.0
+
+# Machine Learning and NLP
+sentence-transformers>=2.2.0
+transformers>=4.25.0
+torch>=1.13.0
+
+# Vector database
+faiss-cpu>=1.7.0
+# For GPU support, replace faiss-cpu with: faiss-gpu>=1.7.0
+
+# LLM integration
+openai>=1.0.0
+
+# Utilities
+tqdm>=4.64.0
+scikit-learn>=1.1.0
+
+# Optional: For better tokenization
+tokenizers>=0.13.0 
